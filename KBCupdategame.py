@@ -30,10 +30,10 @@ for q in questions:
     userinput = input("Enter the correct option (A/B/C): ").lower()
     
     if userinput == q["answer"]:
-        print("Correct Guess! ✅")
+        print("Correct Guess! ")
         score += 1
     else:
-        print("Wrong Guess ❌")
+        print("Wrong Guess ")
 
 print(f"\nThanks for playing! You got {score} out of {len(questions)} correct.")
 
